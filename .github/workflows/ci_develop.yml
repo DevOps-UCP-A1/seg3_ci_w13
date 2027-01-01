@@ -14,7 +14,7 @@ jobs:
       - name: Build and Lint HTML CSS
         run: |
           npx parcel build src/index.html --dist-dir "dist" --public-url "./"
-          npx stylelint src/**/*.css
+          npx stylelint styles/**/*.css
           npx htmlhint src/**/*.html
   build_image_job:
     runs-on: ubuntu-latest
