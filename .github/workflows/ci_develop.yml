@@ -1,0 +1,11 @@
+name: CI for Develop Branch
+on:
+  pull_request:
+    branches:
+      - develop
+jobs:
+  build_lint_job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+      
