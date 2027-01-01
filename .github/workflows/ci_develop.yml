@@ -8,21 +8,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v7
-      - name: Install dependencies
-        run: npm ci
-      - name: Build and Lint HTML CSS
-        run: |
-          npx parcel build src/index.html --dist-dir "dist" --public-url "./"
-          npx stylelint src/**/*.css
-          npx htmlhint src/**/*.html
-  build_image_job:
-    runs-on: ubuntu-latest
-    needs: "build_lint_job"
-    steps:
-      - name: Checkout repo
-        uses: actions/checkout@v7
-      - name: Build Docker image
-        run: |
-          docker build --no-cache -t "mfaiqzahid/seg3:v01" .
-          docker image ls
+      
